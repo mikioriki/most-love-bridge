@@ -1,0 +1,6 @@
+
+[26.12.2026 15:10:14,42] MOST v0.2.0 выпущен: Most_Windows_x64.zip, Most.exe, stage OK
+
+[26.12.2026 15:11:52,36] MOST v0.2.0 выпущен: Most_Windows_x64.zip, Most.exe, stage OK
+
+[26.12.2026 15:13:26,08] MOST v0.2.0 выпущен: Most_Windows_x64.zip, Most.exe, stage OK

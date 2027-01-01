@@ -1,0 +1,10 @@
+__pycache__/
+build/
+dist/
+data/
+releases/
+*.pyc
+*.log
+tools/shots/
+Most_Windows_x64/
+Most_Windows_x64.zip
